@@ -4,10 +4,6 @@ if (!process.env.CLERK_JWT_ISSUER_DOMAIN) {
   throw new Error("CLERK_JWT_ISSUER_DOMAIN is not set");
 }
 
-if (!process.env.CLERK_JWT_APPLICATION_ID) {
-  throw new Error("CLERK_JWT_APPLICATION_ID is not set");
-}
-
 export default {
   providers: [
     // Uncomment this once you have set up a Clerk app
@@ -17,7 +13,7 @@ export default {
       // and configure CLERK_JWT_ISSUER_DOMAIN on the Convex Dashboard
       // See https://docs.convex.dev/auth/clerk#configuring-dev-and-prod-instances
       domain: process.env.CLERK_JWT_ISSUER_DOMAIN,
-      applicationID: process.env.CLERK_JWT_APPLICATION_ID,
+      applicationID: "convex",
     },
   ],
 } satisfies AuthConfig;

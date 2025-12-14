@@ -1,0 +1,183 @@
+{
+  "metadata": {
+    "title": "Morpheus AI | Rüya Yorumcusu",
+    "description": "Matrix esinli rüya günlüğü ve ikili yorumlama deneyimi."
+  },
+  "navigation": {
+    "home": "Ana Sayfa",
+    "dreamConsole": "Rüya Konsolu",
+    "morpheus": "Morpheus",
+    "logIn": "Giriş yap",
+    "join": "Katıl",
+    "launchConsole": "Konsolu Başlat"
+  },
+  "languages": {
+    "en": "English",
+    "tr": "Türkçe",
+    "switchLanguage": "Dil Değiştir"
+  },
+  "homePage": {
+    "exhibitionTitle": "Morpheus.AI Sergisi",
+    "heroTitle": "Paylaşılan Rüyaların Galerisine Girin.",
+    "heroDescription": "Morpheus kolektifi tarafından seçilen genel rüya görsellerine göz atın. Bir karta dokunarak galeriye dalın ve grid boyunca rüya görenlerin seçtiği dallanan gerçeklikleri görün.",
+    "timeRange": "Zaman Aralığı",
+    "filters": {
+      "daily": "Günlük",
+      "weekly": "Haftalık",
+      "monthly": "Aylık",
+      "dailyDescription": "Son 24 saatte çözülen rüyalar.",
+      "weeklyDescription": "Önceki yedi gecenin öne çıkanları.",
+      "monthlyDescription": "Geçmiş otuz günün seçilmiş kronolojisi.",
+      "pillFilter": "Hap Filtresi",
+      "allPills": "Tüm Haplar",
+      "bluePill": "Mavi Hap",
+      "redPill": "Kırmızı Hap",
+      "sortByScore": "Puana Göre ",
+      "defaultSort": "Varsayılan (En Yeni)",
+      "highestToLowest": "Yüksekten Düşüğe",
+      "lowestToHighest": "Düşükten Yükseğe"
+    },
+    "emptyState": "Bu pencerede henüz rüya yok. Morpheus yeni iletiler ortaya çıkardıkça yakında tekrar kontrol edin.",
+    "loadMore": "Daha fazla yükle"
+  },
+  "dreamPage": {
+    "morpheusAI": "Morpheus AI",
+    "heroTitle": "Rüyaya gir, kaderini seç.",
+    "heroDescription": "Bu geceki bilinçaltı yolculuğunu anlat. Senin için ikili gerçeklikler yaratacağız—kırmızı için ham gerçeklik, mavi için huzurlu illüzyon.",
+    "home": "Ana Sayfa"
+  },
+  "galleryPage": {
+    "home": "Ana Sayfa",
+    "publicGallery": "Genel Galeri",
+    "dreamSketchCarousel": "Rüya Çizim Karelesi",
+    "carouselDescription": "Her sahne Yapı'da seçtiğin yolu işliyor. Görsellerde yavaş bir yürüyüş yap veya anlar arasında anında atla."
+  },
+  "choicePage": {
+    "home": "Ana Sayfa"
+  },
+  "dreamForm": {
+    "logTodayDream": "Bugünkü rüyayı kaydet",
+    "formDescription": "Detayları paylaş ve Morpheus'un her iki hapı da işlemesine izin ver.",
+    "dreamLog": "Rüya günlüğü",
+    "placeholder": "Hatırladığın her şeyi anlat, semboller, duygular, soundtrack...",
+    "status": {
+      "ready": "Hazır",
+      "linking": "Bağlanıyor...",
+      "dreamLocked": "Rüya kilitlendi",
+      "recording": "Rüyan Zion arşivlerinde kaydediliyor...",
+      "crafting": "Morpheus ikili yorumlamalarını hazırlıyor...",
+      "openingPortal": "Portal açılıyor...",
+      "interpretMyDream": "Rüyamı yorumla"
+    },
+    "errors": {
+      "emptyDream": "Göndermeden önce rüyanı anlat. Bilinçaltı hikayeni bekliyor.",
+      "tooLong": "Rüya anlatın çok uzun. Matrix'in limitleri var - lütfen 5000 karaktere kadar kısalt.",
+      "alreadyDreamed": "Bugün zaten bir rüya paylaştın. Başka bir portal açmak için yarından sonra dön.",
+      "somethingWrong": "Bir şeyler yanlış gitti. Tekrar dene."
+    },
+    "reset": "Sıfırla",
+    "alreadyUploaded": "Bugün zaten bir rüya yükledin. Başka bir portal açmak için gece yarısından sonra gel."
+  },
+  "pillChoice": {
+    "drawingStyle": "Çizim Stili",
+    "styleDescription": "Rüyanın nasıl görselleştirileceğini seç",
+    "styles": {
+      "sketch": "Çizim",
+      "cartoonish": "Karikatürize",
+      "realistic": "Gerçekçi",
+      "anime": "Anime",
+      "fantastic": "Fantastik",
+      "surreal": "Sürreal"
+    },
+    "dreamNumber": "Rüya #{id}",
+    "chooseReality": "Gerçekliğini seç",
+    "choiceDescription": "Her hap bu rüyayı nasıl hatırlayacağını yeniden yazar. Niyetle seç—geri dönüş yok.",
+    "pills": {
+      "redPill": {
+        "label": "Kırmızı Hap",
+        "description": "Filtresiz gerçek. Ham sembolizm. Rahatsız edici netlik.",
+        "protocol": "Gerçek protokolü",
+        "success": "Kırmızı hapı seçtin. Gerçeğe hoş geldin."
+      },
+      "bluePill": {
+        "label": "Mavi Hap",
+        "description": "Huzurlu illüzyonlar. Nazik yeniden yorumlamalar. Yumuşak inişler.",
+        "protocol": "Sakinlik döngüsü",
+        "success": "Mavi hapı seçtin. Rüya manzarasının tadını çıkar."
+      }
+    },
+    "buttons": {
+      "selected": "Seçildi",
+      "locked": "Kilitlendi",
+      "linking": "Bağlanıyor...",
+      "generating": "Oluşturuluyor...",
+      "ingest": "Yut"
+    },
+    "status": {
+      "decrypting": "Yorumlama çözülüyor...",
+      "establishingUplink": "Yapı'ya güvenli bir uplink kuruluyor.",
+      "noInterpretation": "Yorumlama bulunamadı",
+      "tryNewDream": "Yeni bir rüya oluşturarak yeni bir ikili okuma almayı dene.",
+      "returnToConsole": "Rüya konsoluna dön",
+      "generatingJourney": "Görsel yolculuğun oluşturuluyor...",
+      "canTakeMinute": "Her sahneyi işlediğimiz için bu bir dakika kadar sürebilir.",
+      "visualsReady": "Görsel yolculuk hazır. Galeri açılıyor...",
+      "sketchesStabilized": "Çizimler stabilize edildi. Galeriye giriliyor...",
+      "choiceRecorded": "Seçim kaydedildi: {choice}",
+      "logAnother": "Başka bir rüya kaydet"
+    }
+  },
+  "sketchCarousel": {
+    "loadingGallery": "Galeri yükleniyor...",
+    "galleryNotFound": "Galeri bulunamadı",
+    "dreamReclaimed": "O rüya hiç var olmamış ya da Matrix tarafından geri alınmış.",
+    "interpretationInProgress": "Yorumlama devam ediyor",
+    "stillDecoding": "Morpheus hala bu rüyayı çözüyor. İkili yorumlamalar ortaya çıktığında tekrar kontrol et.",
+    "awaitingChoice": "Seçimin bekleniyor",
+    "pickPill": "Bu rüyayı tek bir gerçekliğe çöktürmek için bir hap seç.",
+    "noSketchesYet": "Henüz çizim mevcut değil",
+    "visualSynthesis": "Görsel sentez hala arka planda işleniyor. Galerinin otomatik olarak açılması gerekiyor.",
+    "returnToConsole": "Rüya konsoluna dön",
+    "sketchDataMissing": "Çizim verisi eksik",
+    "couldntLoad": "Bu rüya için çizim dosyalarını yükleyemedik.",
+    "reload": "Yeniden yükle",
+    "dreamId": "Rüya {id}",
+    "bluePillReality": "Mavi hap gerçekliği",
+    "redPillReality": "Kırmızı hap gerçekliği",
+    "sceneNumber": "Sahne {number}",
+    "sketchMaterializing": "Çizim hala maddeleşiyor...",
+    "previousScene": "Önceki sahne",
+    "nextScene": "Sonraki sahne",
+    "scene": "Sahne {order}"
+  },
+  "exhibitionCard": {
+    "renderingDream": "Rüya işleniyor…",
+    "score": "Puan:",
+    "bluePill": "Mavi Hap",
+    "redPill": "Kırmızı Hap",
+    "enterGallery": "Galeriye Gir →"
+  },
+  "voting": {
+    "signalScore": "Sinyal puanı",
+    "details": "Detaylar",
+    "hide": "Gizle",
+    "awaitingFirstSignal": "İlk sinyal bekleniyor",
+    "trendingPositive": "Pozitif trend",
+    "trendingCritical": "Eleştirel trend",
+    "perfectBalance": "Mükemmel denge",
+    "votes": "oy",
+    "vote": "oy",
+    "breakdown": "Dağılım",
+    "approvals": "Onaylar",
+    "dismissals": "Redler",
+    "netTilt": "Net eğilim",
+    "noSignalsYet": "Henüz sinyal yok. Bu rüyanın nasıl hissettirdiğini kaydeden ilk kişi ol.",
+    "cantVoteOwn": "Kendi rüyan için oy kullanamazsın",
+    "signInToVote": "Oy kullanmak için giriş yap",
+    "liked": "Beğenildi",
+    "like": "Beğen",
+    "dismissed": "Reddedildi",
+    "dislike": "Beğenme",
+    "percentSynced": "{percent}% SENKRONİZE"
+  }
+}

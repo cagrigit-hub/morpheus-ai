@@ -1,0 +1,183 @@
+{
+  "metadata": {
+    "title": "Morpheus AI | Dream Interpreter",
+    "description": "Matrix-inspired dream journaling and dual interpretation experience."
+  },
+  "navigation": {
+    "home": "Home",
+    "dreamConsole": "Dream Console",
+    "morpheus": "Morpheus",
+    "logIn": "Log in",
+    "join": "Join",
+    "launchConsole": "Launch Console"
+  },
+  "languages": {
+    "en": "English",
+    "tr": "Türkçe",
+    "switchLanguage": "Switch Language"
+  },
+  "homePage": {
+    "exhibitionTitle": "Morpheus Exhibition",
+    "heroTitle": "Enter the Gallery of Shared Dreams.",
+    "heroDescription": "Browse public dream renders curated by the Morpheus collective. Tap a card to immerse yourself in the gallery and witness the branching realities chosen by dreamers across the grid.",
+    "timeRange": "Time Range",
+    "filters": {
+      "daily": "Daily",
+      "weekly": "Weekly",
+      "monthly": "Monthly",
+      "dailyDescription": "Dreams decoded in the last 24 hours.",
+      "weeklyDescription": "Highlights across the previous seven nights.",
+      "monthlyDescription": "A curated chronicle of the past thirty days.",
+      "pillFilter": "Pill Filter",
+      "allPills": "All Pills",
+      "bluePill": "Blue Pill",
+      "redPill": "Red Pill",
+      "sortByScore": "Sort by Score",
+      "defaultSort": "Default (Newest)",
+      "highestToLowest": "Highest to Lowest",
+      "lowestToHighest": "Lowest to Highest"
+    },
+    "emptyState": "No dreams in this window yet. Check back soon as Morpheus surfaces new transmissions.",
+    "loadMore": "Load more"
+  },
+  "dreamPage": {
+    "morpheusAI": "Morpheus AI",
+    "heroTitle": "Enter the dream, choose your destiny.",
+    "heroDescription": "Describe tonight's journey through the subconscious. We'll spin up twin realities for you to choose between—red for raw truth, blue for serene illusion.",
+    "home": "Home"
+  },
+  "galleryPage": {
+    "home": "Home",
+    "publicGallery": "Public Gallery",
+    "dreamSketchCarousel": "Dream Sketch Carousel",
+    "carouselDescription": "Each scene renders the path you chose in the Construct. Take a slow walk through the visuals or jump between moments instantly."
+  },
+  "choicePage": {
+    "home": "Home"
+  },
+  "dreamForm": {
+    "logTodayDream": "Log today's dream",
+    "formDescription": "Share the details and let Morpheus render both pills for you.",
+    "dreamLog": "Dream log",
+    "placeholder": "Describe everything you remember, symbols, emotions, the soundtrack...",
+    "status": {
+      "ready": "Ready",
+      "linking": "Linking...",
+      "dreamLocked": "Dream locked",
+      "recording": "Recording your dream in the Zion archives...",
+      "crafting": "Morpheus is crafting your dual interpretations...",
+      "openingPortal": "Opening the portal...",
+      "interpretMyDream": "Interpret my dream"
+    },
+    "errors": {
+      "emptyDream": "Please describe your dream before submitting. The subconscious awaits your story.",
+      "tooLong": "Your dream narrative is too lengthy. The Matrix has limits - please condense to 5000 characters or less.",
+      "alreadyDreamed": "You've already shared a dream today. Return after midnight to open another portal.",
+      "somethingWrong": "Something went wrong. Try again."
+    },
+    "reset": "Reset",
+    "alreadyUploaded": "You already uploaded a dream today. Come back after midnight to open another portal."
+  },
+  "pillChoice": {
+    "drawingStyle": "Drawing Style",
+    "styleDescription": "Choose how your dream will be visualized",
+    "styles": {
+      "sketch": "Sketch",
+      "cartoonish": "Cartoonish",
+      "realistic": "Realistic",
+      "anime": "Anime",
+      "fantastic": "Fantastic",
+      "surreal": "Surreal"
+    },
+    "dreamNumber": "Dream #{id}",
+    "chooseReality": "Choose your reality",
+    "choiceDescription": "Each pill rewrites how you'll remember this dream. Pick with intention—there's no going back.",
+    "pills": {
+      "redPill": {
+        "label": "The Red Pill",
+        "description": "Unfiltered truth. Raw symbolism. Uncomfortable clarity.",
+        "protocol": "Truth protocol",
+        "success": "You chose the red pill. Welcome to the truth."
+      },
+      "bluePill": {
+        "label": "The Blue Pill",
+        "description": "Peaceful illusions. Gentle reinterpretations. Soft landings.",
+        "protocol": "Serenity loop",
+        "success": "You chose the blue pill. Enjoy the dreamscape."
+      }
+    },
+    "buttons": {
+      "selected": "Selected",
+      "locked": "Locked",
+      "linking": "Linking...",
+      "generating": "Generating...",
+      "ingest": "Ingest"
+    },
+    "status": {
+      "decrypting": "Decrypting interpretation...",
+      "establishingUplink": "Establishing a secure uplink to the Construct.",
+      "noInterpretation": "No interpretation found",
+      "tryNewDream": "Try creating a new dream to receive a fresh dual reading.",
+      "returnToConsole": "Return to dream console",
+      "generatingJourney": "Generating your visual journey...",
+      "canTakeMinute": "This can take up to a minute as we render each scene.",
+      "visualsReady": "Visual journey ready. Opening gallery...",
+      "sketchesStabilized": "Sketches stabilized. Entering gallery...",
+      "choiceRecorded": "Choice recorded: {choice}",
+      "logAnother": "Log another dream"
+    }
+  },
+  "sketchCarousel": {
+    "loadingGallery": "Loading gallery...",
+    "galleryNotFound": "Gallery not found",
+    "dreamReclaimed": "That dream either never existed or has been reclaimed by the Matrix.",
+    "interpretationInProgress": "Interpretation in progress",
+    "stillDecoding": "Morpheus is still decoding this dream. Check back once the dual interpretations materialize.",
+    "awaitingChoice": "Awaiting your choice",
+    "pickPill": "Pick a pill to collapse this dream into a single reality.",
+    "noSketchesYet": "No sketches available yet",
+    "visualSynthesis": "Visual synthesis is still rendering in the background. Your gallery will unlock automatically.",
+    "returnToConsole": "Return to dream console",
+    "sketchDataMissing": "Sketch data missing",
+    "couldntLoad": "We couldn't load the sketch files for this dream.",
+    "reload": "Reload",
+    "dreamId": "Dream {id}",
+    "bluePillReality": "Blue pill reality",
+    "redPillReality": "Red pill reality",
+    "sceneNumber": "Scene {number}",
+    "sketchMaterializing": "Sketch still materializing...",
+    "previousScene": "Previous scene",
+    "nextScene": "Next scene",
+    "scene": "Scene {order}"
+  },
+  "exhibitionCard": {
+    "renderingDream": "Rendering dream…",
+    "score": "Score:",
+    "bluePill": "Blue Pill",
+    "redPill": "Red Pill",
+    "enterGallery": "Enter Gallery →"
+  },
+  "voting": {
+    "signalScore": "Signal score",
+    "details": "Details",
+    "hide": "Hide",
+    "awaitingFirstSignal": "Awaiting first signal",
+    "trendingPositive": "Trending positive",
+    "trendingCritical": "Trending critical",
+    "perfectBalance": "Perfect balance",
+    "votes": "votes",
+    "vote": "vote",
+    "breakdown": "Breakdown",
+    "approvals": "Approvals",
+    "dismissals": "Dismissals",
+    "netTilt": "Net tilt",
+    "noSignalsYet": "No signals yet. Be the first to register how this dream felt.",
+    "cantVoteOwn": "Can't vote on your own dream",
+    "signInToVote": "Sign in to vote",
+    "liked": "Liked",
+    "like": "Like",
+    "dismissed": "Dismissed",
+    "dislike": "Dislike",
+    "percentSynced": "{percent}% SYNCED"
+  }
+}

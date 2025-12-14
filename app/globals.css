@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+:root {
+  --background: #010a07;
+  --foreground: #e8ffef;
+  --matrix-green: #00ff41;
+  --matrix-blue: #00c3ff;
+  --matrix-red: #ff003c;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-matrix-green: var(--matrix-green);
+  --color-matrix-blue: var(--matrix-blue);
+  --color-matrix-red: var(--matrix-red);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  position: relative;
+  min-height: 100vh;
+  font-family: var(--font-geist-sans), "Space Mono", monospace;
+  background-color: var(--background);
+  color: var(--foreground);
+  text-rendering: optimizeLegibility;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  background:
+    radial-gradient(circle at top, rgba(0, 255, 65, 0.25), transparent 60%),
+    radial-gradient(circle at bottom, rgba(0, 102, 255, 0.15), transparent 55%);
+}
+
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  opacity: 0.25;
+  background-image: linear-gradient(
+      rgba(0, 255, 65, 0.15) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      90deg,
+      rgba(0, 255, 65, 0.15) 1px,
+      transparent 1px
+    );
+  background-size: 140px 140px;
+  mix-blend-mode: screen;
+}

@@ -1,0 +1,6 @@
+---
+alwaysApply: true
+---
+
+
+We are using windows powershell so do not use unix commands, use windows commands.

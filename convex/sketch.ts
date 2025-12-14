@@ -91,7 +91,7 @@ export const createSketch = action({
               "Content-Type": "application/json",
             },
             body: JSON.stringify({
-              model: "google/gemini-2.5-flash-image",
+              model: process.env.OPENROUTER_IMAGE_MODEL,
               messages: [
                 {
                   role: "user",

@@ -5,14 +5,12 @@ import { type Id } from "@/convex/_generated/dataModel";
 import { getTranslations } from "next-intl/server";
 
 type GalleryPageProps = {
-  params: {
-    dreamId: string;
-  };
+  params: Promise<{ dreamId: string }>;
 };
 
 export default async function GalleryPage({ params }: GalleryPageProps) {
   const t = await getTranslations();
-  const dreamId = params.dreamId as Id<"dream">;
+  const { dreamId } = await params;
   return (
     <div className="min-h-screen bg-[#010807] text-white">
       <div className="relative isolate">
@@ -41,7 +39,7 @@ export default async function GalleryPage({ params }: GalleryPageProps) {
               {t("galleryPage.carouselDescription")}
             </p>
           </div>
-          <SketchCarousel dreamId={dreamId} />
+          <SketchCarousel dreamId={dreamId as Id<"dream">} />
         </div>
       </div>
     </div>

@@ -19,7 +19,7 @@
     "@openrouter/sdk": "^0.2.9",
     "convex": "^1.29.3",
     "lucide-react": "^0.561.0",
-    "next": "15.5.7",
+    "next": "15.5.9",
     "next-intl": "^4.6.0",
     "react": "^19.2.1",
     "react-dom": "^19.2.1"
